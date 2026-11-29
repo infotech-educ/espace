@@ -37,12 +37,22 @@ const DOCUMENTS = [
   {
     id: 101,
     niveau: "tc", // "tc", "1ere", "2eme"
+    type: "Exercices", // "Cours", "Exercices", "Devoir", "TP"
+    titre: "Chapitre 1",
+    description: "Exercices",
+    date: "28 Nov 2026",
+    lienDrive: "https://drive.google.com/file/d/19Ad5sagRNBoDvV2d1sabdvWf7F1I3nsj/view?usp=sharing"
+  },
+  {
+    id: 102,
+    niveau: "tc", // "tc", "1ere", "2eme"
     type: "Cours", // "Cours", "Exercices", "Devoir", "TP"
     titre: "Chapitre 1",
     description: "Support de cours complet au format PDF avec schémas.",
-    date: "22 Nov 2026",
-    lienDrive: " "
-  },/*
+    date: "28 Nov 2026",
+    lienDrive: "https://drive.google.com/file/d/1qzYGHAr_LFwVqdvG7pliwNNc76nof_Uh/view?usp=sharing"
+  },
+  /*
   {
     id: 102,
     niveau: "1ere",
