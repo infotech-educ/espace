@@ -38,7 +38,7 @@ const DOCUMENTS = [
     id: 101,
     niveau: "tc", // "tc", "1ere", "2eme"
     type: "Exercices", // "Cours", "Exercices", "Devoir", "TP"
-    titre: "Chapitre 1",
+    titre: "Chapitre 1 : Exercices",
     description: "Exercices",
     date: "28 Nov 2026",
     lienDrive: "https://drive.google.com/file/d/19Ad5sagRNBoDvV2d1sabdvWf7F1I3nsj/view?usp=sharing"
